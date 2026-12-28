@@ -11,6 +11,7 @@ author_profile: true
 
 <h3> O ciemnej materii</h3>
 
+* Wykład _"Jak zobaczyć niewidzialne?"_, [YouTube](https://www.youtube.com/live/9ZbLBza4OhM)
 * DM Day 2021 i w tym wykład _"Ciemna materia okiem fizyka cząstek"_, [YouTube](https://www.youtube.com/watch?v=t3xYX3vRQ_k)
 * _"Ciemność, widzę ciemność... czyli jak zobaczyć ciemną materię"_, wykład w ramach Maratonu _Delty_, [YouTube](https://www.youtube.com/watch?v=DbDhBKgmh9U)
 * _"Ciemna strona Wszechświata"_, wykład w ramach Festiwalu Nauki, [YouTube](https://www.youtube.com/watch?v=_oMfeke2P7M)
@@ -26,7 +27,7 @@ author_profile: true
 
 <h3>W mediach</h3>
 
-* Udział w programie [Radio Naukowe](https://open.spotify.com/episode/2m0NntuW0lPNlv9SfD6qTR) 
+* Udział w programie [Radio Naukowe](https://open.spotify.com/episode/2m0NntuW0lPNlv9SfD6qTR)
 * Wywiad w Jedynce Polskiego Radia, program [EUREKA](https://www.polskieradio.pl/7/5098/Artykul/2854787,Ciemna-materia-Jedna-z-najwiekszych-zagadek-kosmologii-i-astrofizyki)
 
 <h3>Artykuły popularnonaukowe</h3>

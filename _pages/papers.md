@@ -12,6 +12,27 @@ author_profile: true
 </p>
 
 
+Light Dark Matter from Self-cooling Dark Sectors
+------
+_E. Cervantes, A. Hryczuk, S. Lederer_ <br>
+[arXiv:2608.22307](https://arxiv.org/abs/2608.22307)
+submitted to PRD
+
+<p>
+ <div>
+    <p style="float: right;"><img src="http://ahryczuk.github.io/files/plotTevol.pdf" height="280px" width="280px" border="1px"></p>
+    <p>
+
+    Light thermally produced dark matter is subject to strong bounds stemming from its free-streaming impact on suppressing structure formation. In this paper we show that these limits are significantly alleviated if the dark sector undergoes self-cooling, a new mechanism for lowering the temperature of the dark sector plasma through cannibal self-interactions during freeze-in production. We find that the Lyman-α bounds can be modified by a few orders of magnitude in the sub-MeV region and frozen-in dark matter saturating the observed energy density can be as light as ≈1.9(0.7) keV, compared to the ≈5.7(1.9) keV warm dark matter limits determined from simulations. Interestingly, a secondary phase of cooling due to simultaneously efficient inverse cannibal- and decay-processes can dominate the modifications of Lyman-α bounds, rather than self-thermalization via cannibal-reactions itself.
+
+
+    </p>
+ </div>
+</p>
+
+
+
+
 Exploring non-equilibrium effects in sequential freeze-in
 ------
 _S. Chatterjee, A. Hryczuk_ <br>
